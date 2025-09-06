@@ -1,0 +1,280 @@
+{
+  "main": {
+    "id": "8cb5418a0388f337",
+    "type": "split",
+    "children": [
+      {
+        "id": "645d20275903779b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1794d2c47fceb94e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "QST/QST-20-08-2025-castle-routine-knights.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "QST-20-08-2025-castle-routine-knights"
+            }
+          },
+          {
+            "id": "397a36c41ae34358",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "QST/QST-20-08-2025-help-with-peasents-at-arm.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "QST-20-08-2025-help-with-peasents-at-arm"
+            }
+          },
+          {
+            "id": "ce23ce951ef414f2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "LOC/LOC-20-08-2025-outer-walls-knights.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "LOC-20-08-2025-outer-walls-knights"
+            }
+          },
+          {
+            "id": "05616dea7830f6df",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "LOC/LOC-24-08-2025-eicho-tavern.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "LOC-24-08-2025-eicho-tavern"
+            }
+          },
+          {
+            "id": "78ccb144456e54dd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "LOC/LOC-20-08-2025-flumen-throne-room.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "LOC-20-08-2025-flumen-throne-room"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "317e22bac387f153",
+    "type": "split",
+    "children": [
+      {
+        "id": "c98c9ad5d8eb3e40",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "407c06863203c099",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "e3d8aedff7b7dfe2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#season1",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "64b75d5c10ce9128",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 334.5
+  },
+  "right": {
+    "id": "d59dbe0e68b62f1a",
+    "type": "split",
+    "children": [
+      {
+        "id": "5dee566e85015724",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "64bcecf38f1e9688",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "LOC/LOC-31-08-2025-catalon.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for LOC-31-08-2025-catalon"
+            }
+          },
+          {
+            "id": "bd4d48f828faaa48",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "af297adef08de3bd",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "c840c74471ed0ab6",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "templater-obsidian:Templater": false,
+      "calendarium:Open Calendarium": false
+    }
+  },
+  "active": "05616dea7830f6df",
+  "lastOpenFiles": [
+    "NPC/NPC-24-08-2025-wamba-jester-eicho-tavern.md",
+    "LOC/LOC-24-08-2025-eicho-tavern.md",
+    "LOC/LOC-24-08-2025-village-eicho.md",
+    "LRE/LRE-31-08-2025-milencia-s1-e1-recap.md",
+    "NPC/NPC-24-08-2025-halflinkg-li.md",
+    "FRC/FRC-24-08-2025-season-one-protagonists.md",
+    "ABSTR/ABSTR-24-08-2025-milensia-s1.md",
+    "common-background.md",
+    "templates/name-surname.md",
+    "templates/naming.md",
+    "templates/loc-table.md",
+    "templates/add-link.md",
+    "templates/creator/create-stg.md",
+    "templates/creator/create-qst.md",
+    "templates/creator/create-npc.md",
+    "templates/creator/create-lre.md",
+    "templates/creator/create-loc.md",
+    "templates/creator/create-itm.md",
+    "templates/creator/create-frc.md",
+    "templates/creator/create-abstr.md",
+    "LOC/LOC-20-08-2025-flumen-castle.md",
+    "NPC/NPC-06-09-2025-some-npc.md",
+    "LOC/LOC-20-08-2025-outer-walls-knights.md",
+    "QST/QST-20-08-2025-help-with-peasents-at-arm.md",
+    "QST/QST-20-08-2025-castle-routine-knights.md",
+    "NPC/NPC-20-08-2025-lord-of-knights-flumen.md",
+    "Pasted image 20250831152431.png",
+    "Pasted image 20250831151029.png",
+    "Pasted image 20250831151027.png",
+    "Pasted image 20250831145312.png",
+    "Pasted image 20250831121643.png",
+    "Pasted image 20250824150305.png",
+    "Pasted image 20250823171419.png",
+    "Pasted image 20250823170836.png",
+    "Pasted image 20250823170529.png",
+    "Pasted image 20250824232655.png",
+    "Untitled",
+    "LRE",
+    "STATS",
+    "Scripts/npcTable.js",
+    "LOC/knights",
+    "LOC/factory",
+    "Scripts/locTable.js",
+    "FRC",
+    "templates/experimental",
+    "Scripts/ebaka.js"
+  ]
+}
